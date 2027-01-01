@@ -8,7 +8,7 @@
 # For a containerized dev environment, see Dev Containers: https://guides.rubyonrails.org/getting_started_with_devcontainer.html
 
 # The Ruby version is written out here so Dependabot (docker) can keep it up to date.
-FROM docker.io/library/ruby:4.0.10-slim AS base
+FROM docker.io/library/ruby:4.1.0-slim AS base
 
 # Rails app lives here
 WORKDIR /rails
