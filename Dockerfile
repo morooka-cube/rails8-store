@@ -31,7 +31,9 @@ FROM base AS build
 RUN apt-get update -qq && \
     apt-get install --no-install-recommends -y build-essential git pkg-config \
     # Install libraries for psych YAML parsing
-    libyaml-dev && \
+    libyaml-dev \
+    # Headers for the openssl gem that net-ssh 8 needs
+    libssl-dev && \
     rm -rf /var/lib/apt/lists /var/cache/apt/archives
 
 # Install application gems
